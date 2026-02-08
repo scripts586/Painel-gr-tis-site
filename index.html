@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Painel V6 Free Blackzin</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#000;
+    color:white;
+}
+.container{
+    max-width:360px;
+    margin:30px auto;
+    border:2px solid #ff0000;
+    padding:15px;
+    border-radius:15px;
+    box-shadow:0 0 15px red;
+}
+h1,h2{
+    text-align:center;
+    color:red;
+    text-shadow:0 0 10px red;
+}
+.section{
+    border:2px solid red;
+    border-radius:12px;
+    padding:10px;
+    margin-bottom:12px;
+}
+.option{
+    padding:8px;
+    border-bottom:1px solid #444;
+}
+button{
+    width:100%;
+    padding:14px;
+    background:red;
+    border:none;
+    color:white;
+    font-size:15px;
+    border-radius:12px;
+    margin-top:10px;
+    cursor:pointer;
+}
+.status{
+    text-align:center;
+    margin-top:10px;
+    color:#00ff00;
+}
+a{color:white;text-decoration:none;}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>PAINEL V6 FREE BLACKZIN</h1>
+
+    <div class="section">
+        <h2>⚙️ Funções</h2>
+
+        <div class="option">
+            <label><input type="checkbox" id="norecoil"> Norecoil</label>
+        </div>
+
+        <div class="option">
+            <label><input type="checkbox" id="aimlock"> Aim Lock</label>
+        </div>
+
+        <div class="option">
+            <label><input type="checkbox" id="aimaux"> Aimbot Auxílio</label>
+        </div>
+
+        <div class="option">
+            <label><input type="checkbox" id="aimcabeca"> Aimbot Cabeça</label>
+        </div>
+
+        <div class="option">
+            <label><input type="checkbox" id="fov"> Fov Auxílio</label>
+        </div>
+    </div>
+
+    <button onclick="ativar()">ATIVAR OPÇÕES</button>
+
+    <p class="status" id="status"></p>
+
+    <div class="section">
+        <p>Versão: V6.0</p>
+        <p>Créditos: BLACKZIN</p>
+        <p>
+            Discord:
+            <a href="https://discord.gg/EsWb49X5UC" target="_blank">Entrar no servidor</a>
+        </p>
+    </div>
+</div>
+
+<script>
+function ativar(){
+    let ativos = [];
+
+    if(document.getElementById("norecoil").checked) ativos.push("Norecoil");
+    if(document.getElementById("aimlock").checked) ativos.push("Aim Lock");
+    if(document.getElementById("aimaux").checked) ativos.push("Aimbot Auxílio");
+    if(document.getElementById("aimcabeca").checked) ativos.push("Aimbot Cabeça");
+    if(document.getElementById("fov").checked) ativos.push("Fov Auxílio");
+
+    if(ativos.length > 0){
+        document.getElementById("status").innerText =
+            "Opções ativadas: " + ativos.join(", ");
+    } else {
+        document.getElementById("status").innerText =
+            "Nenhuma opção selecionada.";
+    }
+}
+</script>
+
+</body>
+  </html>
+  
